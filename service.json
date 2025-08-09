@@ -1,0 +1,17 @@
+{
+  "name": "discord-xp-bot",
+  "env": {
+    "DISCORD_TOKEN": {
+      "required": true
+    },
+    "CLIENT_ID": {
+      "required": true
+    },
+    "GUILD_ID": {
+      "required": true
+    },
+    "WELCOME_CHANNEL_ID": {
+      "required": true
+    }
+  }
+}
